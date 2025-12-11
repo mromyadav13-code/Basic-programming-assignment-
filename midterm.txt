@@ -1,0 +1,60 @@
+Question 1: What is the software frequently utilized by end users called (like Word, PowerPoint)?
+Answer 1: Application Software
+
+Question 2: The unit KIPS is used to measure the speed of __?
+Answer 2: Processor
+
+Question 3: In 1999, the Melissa virus was a widely publicised__?
+Answer 3: E-mail virus
+
+Question 4: The ability of an OS to run more than one application at a time is called?
+Answer 4: Multitasking
+
+Question 5: A modem is connected to a__?
+Answer 5: Telephone Line
+
+Question 6: A normal CD- ROM usually can store up to _____data?
+Answer 6: 680 MB
+
+Question 7: Computers, combine both measuring and counting, are called__?
+Answer 7: Hybrid Computer
+
+Question 8: The basic goal of computer process is to convert data into ___?
+Answer 8: Information
+
+Question 9: A computer program that converts an entire program into machine language atone time is called__?
+Answer 9: Characters
+
+Question 10: What kind of memory is both static and non -volatile?
+Answer 10: ROM
+
+Question 11: Which file contains permanent data and gets updated during the processing of transactions?
+Answer 11: Master File
+
+Question 12: A DVD is an example of an__?
+Answer 12: Optical Disc
+
+Question 13: First page of Website is termed as__?
+Answer 13: Homepage
+
+Question 14: Large transaction processing systems in automated organisations use__?
+Answer 14: Batch Processing
+
+Question 15: Name of 1st electronic computer?
+Answer 15: ENIAC
+
+Question 16: The scrambling of code is known as__?
+Answer 16: Encryption
+
+Question 17: The first computers were programmed using__?
+Answer 17: Machine Language
+
+Question 18: Collecting personal information and effectively posing as another individual is known as the crime of__?
+Answer 18: Identity theft
+
+Question 19: BCD is __?
+Answer 19: Binary Coded Decimal
+
+Question 20: What type of virus uses computer hosts to reproduce itself?
+Answer 20: Worm
+
